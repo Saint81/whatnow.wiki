@@ -9,4 +9,4 @@ query format:
 http://www.backworlds.com/whatnow/index.php?id=whatnow123&query=A or B&response0=Option A&response1=Option B
 
 response format
-http://www.backworlds.com/whatnow/index.php?id=whatnow123
+http://www.backworlds.com/whatnow/index.php?id=whatnow123&getresponse=1
