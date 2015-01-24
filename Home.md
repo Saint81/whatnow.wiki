@@ -10,3 +10,5 @@ http://www.backworlds.com/whatnow/index.php?id=whatnow123&query=A or B&response0
 
 response format
 http://www.backworlds.com/whatnow/index.php?id=whatnow123&getresponse=1
+
+SFML tile demo: http://www.ekermo.se/tmp/tile_demo_sfml.zip
